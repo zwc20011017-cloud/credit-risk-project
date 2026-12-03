@@ -308,6 +308,40 @@ with tab_perf:
             with chart_area():
                 st.image(str(p), width="stretch")
 
+    st.divider()
+    st.subheader("Project conclusion")
+    st.markdown(f"""
+**What we achieved.** We built a complete benchmark workflow to predict serious delinquency
+(90+ days past due) within the next two years. Using **{meta['clean_rows']:,} retained records**,
+we connected data cleaning and feature engineering with a comparison of **{len(comp)} model configurations**.
+The interactive website brings together data insights, model evaluation and a prediction demonstration.
+
+**Model findings.** **{meta['best_model']}** achieved the highest observed hold-out ROC-AUC
+(**{meta['best_metrics']['ROC-AUC']:.3f}**), with a five-fold CV AUC of
+**{meta['best_metrics']['CV AUC (mean)']:.3f}**. At the **0.50 decision threshold**, hold-out accuracy
+was **{meta['best_metrics']['Accuracy']:.1%}** and recall was **{meta['best_metrics']['Recall']:.1%}**.
+Several model configurations performed very similarly, so the small AUC differences do not establish
+a reliably superior model.
+
+**Risk insights and decisions.** Permutation importance showed that the saved pipeline relied most
+on revolving credit utilisation and historical late-payment records. These findings describe predictive
+information in this benchmark, rather than causal effects. The threshold analysis also showed the
+trade-off between missed high-risk cases and false alarms; 0.50 is an evaluation setting, not a validated
+optimal lending cut-off.
+
+**Limits of the evidence.** The approximately **50/50 class balance** does not represent a verified
+real-world event rate, and the dataset's exact calendar period is unknown. The hold-out comparison
+influenced model selection, so it provides internal benchmark evidence rather than independent external
+confirmation. Fixed caps, the treatment of codes 96/98 and the 0.35 debt-ratio imputation remain
+preprocessing assumptions. Absolute risk probabilities have not been calibrated for a representative
+lending population.
+
+**Next steps.** Validate on an independent, representative sample with compatible features and the
+same outcome definition and prediction horizon. Then assess probability calibration, test sensitivity
+to the preprocessing assumptions, and select a decision threshold using validation data and the costs
+of missed events and false alarms.
+""")
+
 # ------------------------------------------------------------------ EDA TAB
 with tab_eda:
     summary = load_data_summary()
