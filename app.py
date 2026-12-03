@@ -17,6 +17,11 @@ BASE = Path(__file__).parent
 st.set_page_config(page_title="Credit Default Risk Predictor", page_icon="💳", layout="wide")
 
 
+def chart_area():
+    """Center charts at 60% of the available width, preserving their aspect ratio."""
+    return st.columns([2, 6, 2], gap=None)[1]
+
+
 @st.cache_resource
 def load_model():
     return joblib.load(BASE / "model" / "credit_model.joblib")
@@ -136,7 +141,8 @@ with tab_pred:
             ax.set_xlim(0, 1)
             ax.set_yticks([])
             ax.set_xlabel("Predicted default probability (dashed line = threshold)")
-            st.pyplot(fig)
+            with chart_area():
+                st.pyplot(fig, width="stretch")
 
             # Plain-language risk factors
             st.markdown("**Key factors in this profile**")
@@ -299,7 +305,8 @@ with tab_perf:
                            "is present and 0 means it is absent. These are input flags, not the outcome label.")
         p = BASE / "charts" / f"{img}.png"
         if p.exists():
-            st.image(str(p), width="stretch")
+            with chart_area():
+                st.image(str(p), width="stretch")
 
 # ------------------------------------------------------------------ EDA TAB
 with tab_eda:
@@ -411,9 +418,5 @@ with tab_eda:
         st.markdown(guide)
         p = BASE / "charts" / f"{img}.png"
         if p.exists():
-            if img == "01_class_balance":
-                _, target_chart, _ = st.columns([2, 6, 2], gap=None)
-                with target_chart:
-                    st.image(str(p), width="stretch")
-            else:
+            with chart_area():
                 st.image(str(p), width="stretch")
