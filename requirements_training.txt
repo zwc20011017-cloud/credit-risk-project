@@ -1,0 +1,4 @@
+-r requirements_app.txt
+seaborn>=0.12
+jupyterlab>=4
+ipykernel>=6

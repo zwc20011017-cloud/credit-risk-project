@@ -1,0 +1,302 @@
+{
+  "source_name": "Credit Risk Benchmark Dataset",
+  "source_url": "https://www.kaggle.com/datasets/adilshamim8/credit-risk-benchmark-dataset/data",
+  "source_csv_sha256": "021521667577dd613c048c5e5c3e754e38b34842e5b91661b93df7e633ede578",
+  "raw_rows": 16714,
+  "raw_columns": 11,
+  "clean_rows": 16712,
+  "original_features": [
+    "rev_util",
+    "age",
+    "late_30_59",
+    "debt_ratio",
+    "monthly_inc",
+    "open_credit",
+    "late_90",
+    "real_estate",
+    "late_60_89",
+    "dependents"
+  ],
+  "final_features": [
+    "rev_util",
+    "age",
+    "late_30_59",
+    "debt_ratio",
+    "monthly_inc",
+    "open_credit",
+    "late_90",
+    "late_60_89",
+    "dependents",
+    "late_code_flag",
+    "income_missing",
+    "total_late",
+    "income_per_person"
+  ],
+  "null_cells_raw": 0,
+  "null_cells_processed_features": 0,
+  "duplicate_rows_removed": 2,
+  "class_counts": {
+    "0": 8357,
+    "1": 8355
+  },
+  "special_code_records_raw": 89,
+  "special_code_records_clean": 88,
+  "zero_or_negative_income_records_clean": 180,
+  "original_summary": [
+    {
+      "Feature": "rev_util",
+      "Count": 16712.0,
+      "Mean": 4.8003162928,
+      "Std. dev.": 204.0745518467,
+      "Min": 0.0,
+      "25%": 0.0823597735,
+      "Median": 0.442985954,
+      "75%": 0.9265879372,
+      "Max": 22000.0
+    },
+    {
+      "Feature": "age",
+      "Count": 16712.0,
+      "Mean": 48.7999042604,
+      "Std. dev.": 13.9052825746,
+      "Min": 21.0,
+      "25%": 38.0,
+      "Median": 48.0,
+      "75%": 58.0,
+      "Max": 101.0
+    },
+    {
+      "Feature": "late_30_59",
+      "Count": 16712.0,
+      "Mean": 1.104535663,
+      "Std. dev.": 7.1340481371,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 1.0,
+      "Max": 98.0
+    },
+    {
+      "Feature": "debt_ratio",
+      "Count": 16712.0,
+      "Mean": 30.9840057526,
+      "Std. dev.": 719.7378447009,
+      "Min": 0.0,
+      "25%": 0.1560788197,
+      "Median": 0.322317727,
+      "75%": 0.5334578762,
+      "Max": 61106.5
+    },
+    {
+      "Feature": "monthly_inc",
+      "Count": 16712.0,
+      "Mean": 6118.7926041168,
+      "Std. dev.": 5931.8757724544,
+      "Min": 0.0,
+      "25%": 3130.0,
+      "Median": 5000.0,
+      "75%": 7574.25,
+      "Max": 250000.0
+    },
+    {
+      "Feature": "open_credit",
+      "Count": 16712.0,
+      "Mean": 8.5047271422,
+      "Std. dev.": 5.3704802131,
+      "Min": 0.0,
+      "25%": 5.0,
+      "Median": 8.0,
+      "75%": 11.0,
+      "Max": 57.0
+    },
+    {
+      "Feature": "late_90",
+      "Count": 16712.0,
+      "Mean": 0.8580062231,
+      "Std. dev.": 7.1285084935,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 0.0,
+      "Max": 98.0
+    },
+    {
+      "Feature": "real_estate",
+      "Count": 16712.0,
+      "Mean": 1.0475706079,
+      "Std. dev.": 1.2725891156,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 1.0,
+      "75%": 2.0,
+      "Max": 29.0
+    },
+    {
+      "Feature": "late_60_89",
+      "Count": 16712.0,
+      "Mean": 0.7285782671,
+      "Std. dev.": 7.099398705,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 0.0,
+      "Max": 98.0
+    },
+    {
+      "Feature": "dependents",
+      "Count": 16712.0,
+      "Mean": 0.9444710388,
+      "Std. dev.": 1.1988182881,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 2.0,
+      "Max": 8.0
+    }
+  ],
+  "processed_summary": [
+    {
+      "Feature": "rev_util",
+      "Count": 16712.0,
+      "Mean": 0.5021185886,
+      "Std. dev.": 0.4162271251,
+      "Min": 0.0,
+      "25%": 0.0823597735,
+      "Median": 0.442985954,
+      "75%": 0.9265879372,
+      "Max": 2.0
+    },
+    {
+      "Feature": "age",
+      "Count": 16712.0,
+      "Mean": 48.7999042604,
+      "Std. dev.": 13.9052825746,
+      "Min": 21.0,
+      "25%": 38.0,
+      "Median": 48.0,
+      "75%": 58.0,
+      "Max": 101.0
+    },
+    {
+      "Feature": "late_30_59",
+      "Count": 16712.0,
+      "Mean": 0.5888583054,
+      "Std. dev.": 1.1238341233,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 1.0,
+      "Max": 13.0
+    },
+    {
+      "Feature": "debt_ratio",
+      "Count": 16712.0,
+      "Mean": 0.4299271865,
+      "Std. dev.": 0.5474772,
+      "Min": 0.0,
+      "25%": 0.1565683152,
+      "Median": 0.322507654,
+      "75%": 0.5223094868,
+      "Max": 5.0
+    },
+    {
+      "Feature": "monthly_inc",
+      "Count": 16712.0,
+      "Mean": 5986.729535663,
+      "Std. dev.": 4374.3628797534,
+      "Min": 0.0,
+      "25%": 3130.0,
+      "Median": 5000.0,
+      "75%": 7574.25,
+      "Max": 30000.0
+    },
+    {
+      "Feature": "open_credit",
+      "Count": 16712.0,
+      "Mean": 8.5047271422,
+      "Std. dev.": 5.3704802131,
+      "Min": 0.0,
+      "25%": 5.0,
+      "Median": 8.0,
+      "75%": 11.0,
+      "Max": 57.0
+    },
+    {
+      "Feature": "late_90",
+      "Count": 16712.0,
+      "Mean": 0.342209191,
+      "Std. dev.": 0.9622740019,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 0.0,
+      "Max": 15.0
+    },
+    {
+      "Feature": "late_60_89",
+      "Count": 16712.0,
+      "Mean": 0.2129009095,
+      "Std. dev.": 0.6181048868,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 0.0,
+      "Max": 11.0
+    },
+    {
+      "Feature": "dependents",
+      "Count": 16712.0,
+      "Mean": 0.9444710388,
+      "Std. dev.": 1.1988182881,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 2.0,
+      "Max": 8.0
+    },
+    {
+      "Feature": "late_code_flag",
+      "Count": 16712.0,
+      "Mean": 0.0052656774,
+      "Std. dev.": 0.0723758485,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 0.0,
+      "Max": 1.0
+    },
+    {
+      "Feature": "income_missing",
+      "Count": 16712.0,
+      "Mean": 0.0107707037,
+      "Std. dev.": 0.1032246735,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 0.0,
+      "Max": 1.0
+    },
+    {
+      "Feature": "total_late",
+      "Count": 16712.0,
+      "Mean": 1.1439684059,
+      "Std. dev.": 1.9706361558,
+      "Min": 0.0,
+      "25%": 0.0,
+      "Median": 0.0,
+      "75%": 2.0,
+      "Max": 18.0
+    },
+    {
+      "Feature": "income_per_person",
+      "Count": 16712.0,
+      "Mean": 3960.0970354208,
+      "Std. dev.": 3525.3261044434,
+      "Min": 0.0,
+      "25%": 1668.0,
+      "Median": 3000.0,
+      "75%": 5096.25,
+      "Max": 30000.0
+    }
+  ]
+}

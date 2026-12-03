@@ -1,0 +1,20 @@
+# Local environments and caches
+.venv/
+.venv_app/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Local secrets and editor lock files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+~$*
+*.before_*.py
+
+# JavaScript dependencies and generated local logs
+node_modules/
+*.log
